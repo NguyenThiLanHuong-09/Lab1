@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Spring Security Demo - Login</title>
+</head>
+<body>
+
+<h1><i th:text="${message}"></i></h1>
+
+<form action="/login/check" method="post">
+    <p>Username: <input name="username"></p>
+    <p>Password: <input name="password" type="password"></p>
+    <p>
+        <input type="checkbox" name="remember-me"> Remember me?
+    </p>
+    <p><button>Login</button></p>
+</form>
+
+</body>
+</html>
